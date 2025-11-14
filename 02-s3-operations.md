@@ -52,3 +52,10 @@ aws s3 cp file-name s3://your-bucket-name
 ```bash 
 aws s3 cp s3://your-bucket-name/object-name ./
 
+
+###########You want to check metadata of a particular object:
+```bash 
+aws s3api head-object \
+--bucket your-bucket-name \
+--key object-key
+
